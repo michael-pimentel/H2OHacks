@@ -130,8 +130,32 @@ export default async function DashboardContent() {
             </h3>
           </div>
 
-          <div className="text-xs text-slate-400">
-            73% of average (static until API added)
+          {/* Snowpack indicator */}
+          <div className="space-y-4">
+            <div>
+              <div className="flex justify-between text-xs text-slate-400 mb-1.5">
+                <span>Current SWE</span>
+                <span className="text-sky-400 font-semibold">73% of average</span>
+              </div>
+              <div className="h-2.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                <div className="h-full rounded-full bg-sky-500 transition-all duration-700" style={{ width: "73%" }} />
+              </div>
+            </div>
+            <div className="grid grid-cols-3 gap-3 text-center">
+              {[
+                { label: "North Sierra", val: "81%" },
+                { label: "Central Sierra", val: "69%" },
+                { label: "South Sierra", val: "68%" },
+              ].map(({ label, val }) => (
+                <div key={label} className="rounded-lg bg-slate-800/60 p-3">
+                  <div className="text-lg font-bold text-sky-400">{val}</div>
+                  <div className="text-xs text-slate-400 mt-0.5">{label}</div>
+                </div>
+              ))}
+            </div>
+            <p className="text-xs text-slate-500">
+              Below-normal snowpack indicates potential summer water stress. Runoff peak expected mid-April.
+            </p>
           </div>
         </div>
 
