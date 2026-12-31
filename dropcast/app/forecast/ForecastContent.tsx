@@ -22,6 +22,7 @@ export default function ForecastPageContent() {
       userDailyUsageAF: stats.dailyAF,
       month,
       capacityAF: reservoir.capacityAF,
+      stationId: reservoir.id,
     });
   }, [reservoir, stats.dailyAF]);
 

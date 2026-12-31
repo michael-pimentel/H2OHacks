@@ -25,7 +25,7 @@ export default function ForecastPage() {
           </p>
         </div>
         <div className="ml-auto hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/10 ring-1 ring-amber-500/30">
-          <span className="text-xs text-amber-400 font-medium">Linear Model</span>
+          <span className="text-xs text-amber-400 font-medium">Gradient Boosting</span>
         </div>
       </div>
 

@@ -25,7 +25,7 @@ function getStatus(pct: number): ReservoirWithData["status"] {
 async function fetchCDEC(stationId: string): Promise<ReservoirDataPoint[]> {
   const end = new Date();
   const start = new Date();
-  start.setDate(start.getDate() - 365);
+  start.setDate(start.getDate() - 400); // forecast needs a 365-day lag
 
   const url =
     `https://cdec.water.ca.gov/dynamicapp/req/JSONDataServlet` +

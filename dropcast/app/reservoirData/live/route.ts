@@ -7,6 +7,7 @@ const USGS_URL =
 // but now it's only used for estimation clarity
 const CAPACITY = 2_041_000;
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any -- untyped USGS JSON
 function extractUSGSValue(json: any): number | null {
   try {
     return Number(
@@ -74,7 +75,7 @@ export async function GET() {
       history: buildHistory(percentFull),
       dataSource: "usgs-live",
     });
-  } catch (err) {
+  } catch {
     return NextResponse.json(
       {
         error: "failed to fetch USGS data",

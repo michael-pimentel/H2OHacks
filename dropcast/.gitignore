@@ -34,3 +34,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# CDEC downloads for ml/train_forecast.py (re-downloaded on demand)
+ml/data/
+__pycache__/

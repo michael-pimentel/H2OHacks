@@ -3,11 +3,12 @@ import { getPrecipData } from "@/lib/seedData";
 import ReservoirCard from "@/components/ReservoirCard";
 import PrecipChart from "@/components/PrecipChart";
 import { CloudSnow, Droplets } from "lucide-react";
+import type { PrecipDataPoint, ReservoirWithData } from "@/types";
 
 export default async function DashboardContent() {
   // 🛡️ SAFE DATA FETCH
-  let reservoirs: any[] = [];
-  let precip: string | any[] = [];
+  let reservoirs: ReservoirWithData[] = [];
+  let precip: PrecipDataPoint[] = [];
 
   try {
     reservoirs = await fetchAllReservoirs();
